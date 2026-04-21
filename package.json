@@ -14,7 +14,7 @@
     "format": "prettier . --write"
   },
   "dependencies": {
-    "astro": "5.16.15",
+    "astro": "6.1.6",
     "zod": "3.23.8"
   },
   "devDependencies": {
